@@ -1,20 +1,4 @@
-HELPDESKIA 2.0.1 - CORRECCION DE IMAGENES
-
-SI YA LO TIENES INSTALADO:
-1. Cierra la ventana de iniciar.bat.
-2. Extrae el ZIP de actualizacion dentro de la carpeta que contiene agent.py.
-3. Acepta reemplazar los archivos. No borres .venv ni tus datos.
-4. Ejecuta reparar_imagenes.bat para comprobar el modelo visual.
-5. Ejecuta iniciar.bat y abre http://localhost:8080. Pulsa Ctrl+F5.
-6. Adjunta data/imagenes/impresora.png o pega una captura con Ctrl+V.
-
-INSTALACION NUEVA (ZIP COMPLETO):
-Extrae todo. En HelpDeskIA, ejecuta instalar.bat y luego iniciar.bat.
-Requiere Python, Docker Desktop y Ollama instalados, como la version anterior.
-El entorno .venv se crea localmente y no se incluye en el ZIP.
-
-La prueba de reparacion descarga el modelo si falta y ejecuta una consulta visual real.
-Si Ollama es antiguo, actualizalo desde https://ollama.com/download/windows.
-Se han verificado 21 pruebas unitarias y el endpoint HTTP con Ollama simulado.
-No se ha podido ejecutar Ollama real ni los scripts de Windows en este entorno.
-No subas capturas con datos de pacientes, contrasenas o datos confidenciales.
+HELPDESKIA 3.1
+Sigue LEEME_PRIMERO.txt para actualizar, conservar el historial y crear la
+contrasena del tecnico Daniel Andaluz. Incluye la correccion de imagenes,
+el chat persistente y el escalado humano de las versiones anteriores.

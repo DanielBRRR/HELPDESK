@@ -1,0 +1,169 @@
+intencion,texto,split
+normal,mi impresora no imprime,train
+normal,outlook no conecta con el servidor,train
+normal,puedes explicarme el error,train
+normal,necesito instalar el controlador,train
+normal,no quiero hablar con un humano,train
+normal,no necesito un técnico de momento,train
+normal,qué es soporte humano,train
+normal,gracias ya funciona,train
+normal,me sale un mensaje extraño,train
+normal,qué versión de windows tengo,train
+normal,no sé cómo resolver el problema,train
+normal,quiero que me ayude la inteligencia artificial,train
+normal,la pantalla se queda en negro,train
+normal,no funciona la vpn,train
+normal,cómo reseteo el programa,train
+normal,puedes revisar la captura,train
+normal,necesito ayuda con mi cuenta,train
+normal,cuál es la causa del error,train
+normal,he probado otro cable y ahora funciona,train
+normal,la red va muy lenta,train
+normal,la impresora está desconectada,train
+normal,es urgente que revise el correo,train
+normal,el programa indica error de driver,train
+normal,dónde encuentro el manual,train
+normal,no estoy enfadado,train
+normal,no estoy cabreado con nadie,train
+normal,estoy contento ya se resolvió,train
+normal,necesito asistencia informática,train
+normal,el usuario informa de un fallo,train
+normal,quiero entender qué es un agente humano,train
+normal,mi colega está enfadado pero yo quiero seguir,train
+normal,soporte de hardware para portátil,train
+humano,quiero hablar con una persona,train
+humano,pásame con un humano,train
+humano,quiero un técnico real,train
+humano,necesito hablar con soporte humano,train
+humano,transfiéreme a un operador,train
+humano,quiero atención humana,train
+humano,deriva esta incidencia a un técnico,train
+humano,escala mi incidencia a una persona,train
+humano,ponme en contacto con un agente,train
+humano,no quiero hablar con un bot quiero una persona,train
+humano,prefiero un asistente humano,train
+humano,puedo hablar con alguien de soporte,train
+humano,quiero que me atienda un trabajador,train
+humano,me puedes pasar a un técnico de verdad,train
+humano,necesito un operador humano,train
+humano,contacta con el equipo técnico,train
+humano,no quiero seguir con la ia pásame a alguien,train
+humano,necesito que me atienda una persona real,train
+humano,solicito atención de un técnico,train
+humano,quiero abrir un ticket para un humano,train
+humano,que lo revise una persona del departamento,train
+humano,me gustaría hablar con un supervisor,train
+humano,necesito asistencia de una persona,train
+humano,por favor escala el caso,train
+humano,quiero hablar con alguien de informática,train
+humano,quiero hablar con el encargado,train
+humano,derívame al servicio técnico,train
+humano,comunícame con soporte real,train
+humano,quiero un agente humano por favor,train
+humano,pásame a servicio técnico,train
+humano,quiero que me atienda una persona,train
+humano,necesito un especialista humano,train
+enfado,estoy muy cabreado,train
+enfado,estoy harto de esto,train
+enfado,esto es una mierda,train
+enfado,estoy enfadadísimo con el servicio,train
+enfado,me tienes hasta las narices,train
+enfado,estoy desesperado y muy frustrado,train
+enfado,qué asco de servicio,train
+enfado,no puedo más con esta mierda,train
+enfado,estoy indignado con la atención,train
+enfado,esto es intolerable,train
+enfado,estoy hasta los cojones,train
+enfado,menuda puta mierda de soporte,train
+enfado,estoy muy frustrado no me ayudáis,train
+enfado,me estáis tomando el pelo,train
+enfado,esto es una vergüenza,train
+enfado,me cago en todo esto,train
+enfado,harto de perder el tiempo,train
+enfado,me estoy poniendo de los nervios con vosotros,train
+enfado,qué servicio más lamentable,train
+enfado,me tenéis quemado,train
+enfado,estoy furioso con esto,train
+enfado,me parece indignante,train
+enfado,esto me está sacando de quicio,train
+enfado,estoy muy molesto con la ayuda,train
+enfado,qué desastre de asistencia,train
+enfado,estoy cansado de vuestras respuestas inútiles,train
+enfado,ya me habéis hecho enfadar,train
+enfado,no aguanto este servicio,train
+enfado,estoy hasta arriba de rabia,train
+enfado,cada vez estoy más cabreado,train
+enfado,esto es desesperante,train
+enfado,estoy muy decepcionado con el soporte,train
+sin_resolver,sigue sin funcionar,train
+sin_resolver,ya lo he probado y no va,train
+sin_resolver,he hecho todos los pasos y sigue igual,train
+sin_resolver,no se ha solucionado,train
+sin_resolver,todavía aparece el mismo error,train
+sin_resolver,nada de lo que dices funciona,train
+sin_resolver,lo he intentado varias veces y falla,train
+sin_resolver,no ha servido de nada tu solución,train
+sin_resolver,no funciona después de reiniciar,train
+sin_resolver,continúa el problema,train
+sin_resolver,el error persiste,train
+sin_resolver,no has resuelto mi incidencia,train
+sin_resolver,he seguido las instrucciones pero sigue fallando,train
+sin_resolver,ninguna solución me funciona,train
+sin_resolver,la incidencia sigue abierta porque no se arregló,train
+sin_resolver,ya lo intenté y nada,train
+sin_resolver,no solucionaste el fallo,train
+sin_resolver,el problema no se arregla con esos pasos,train
+sin_resolver,he probado eso y no cambia nada,train
+sin_resolver,no me sirve esa respuesta,train
+sin_resolver,sigue dando error después de tus pasos,train
+sin_resolver,no ha funcionado la comprobación,train
+sin_resolver,he repetido lo indicado y persiste,train
+sin_resolver,estamos igual que antes,train
+sin_resolver,no se arregló haciendo eso,train
+sin_resolver,continúo sin poder entrar después de probarlo,train
+sin_resolver,todavía falla tras aplicar la solución,train
+sin_resolver,tus recomendaciones no han funcionado,train
+sin_resolver,no consigue arreglarse con lo anterior,train
+sin_resolver,no me has podido ayudar,train
+sin_resolver,el fallo sigue presente tras tus indicaciones,train
+sin_resolver,todo sigue exactamente igual,train
+normal,no necesito asistencia humana,test
+normal,la conexión no funciona,test
+normal,qué significa el error de outlook,test
+normal,ya está arreglado gracias,test
+normal,quiero que la IA me oriente,test
+normal,no estoy enfadado solo pregunto,test
+normal,el técnico instaló la aplicación,test
+normal,puedo adjuntar una foto,test
+normal,el usuario se llama Humano,test
+normal,he comprobado el cable y funciona,test
+humano,prefiero hablar con un técnico de verdad,test
+humano,me gustaría que me atendiera un humano,test
+humano,por favor pásame con alguien de soporte,test
+humano,deriva el caso al equipo humano,test
+humano,quiero que una persona me ayude,test
+humano,necesito comunicarme con el servicio técnico,test
+humano,solicito hablar con un operador,test
+humano,pásame con un agente real,test
+humano,podéis asignar un técnico a mi caso,test
+humano,no quiero más bots dame una persona,test
+enfado,estoy cabreadísimo con vosotros,test
+enfado,me tenéis hasta el gorro,test
+enfado,estoy muy enfadado con este servicio,test
+enfado,qué vergüenza de atención,test
+enfado,la situación me tiene desesperado,test
+enfado,estoy hartísimo de esperar,test
+enfado,menudo desastre de soporte,test
+enfado,esto me da mucha rabia,test
+enfado,estoy totalmente frustrado,test
+enfado,me parece intolerable la atención,test
+sin_resolver,he realizado tus pasos y el error continúa,test
+sin_resolver,sigo sin poder imprimir después de probarlo,test
+sin_resolver,no se solucionó el problema,test
+sin_resolver,lo intenté y sigue sin ir,test
+sin_resolver,la solución que me diste no sirvió,test
+sin_resolver,no cambió nada al hacer lo indicado,test
+sin_resolver,el fallo persiste tras reiniciar,test
+sin_resolver,no he conseguido arreglarlo con tu ayuda,test
+sin_resolver,volvió a fallar después de seguir las instrucciones,test
+sin_resolver,sigo teniendo exactamente el mismo problema,test

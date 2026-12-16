@@ -25,6 +25,7 @@ Run ollama @('pull','qwen2.5vl:3b')
 Run $python @('data_source.py')
 Run $python @('knowledge_source.py')
 Run $python @('train.py')
+Run $python @('train_escalation.py')
 Run $python @('agent.py','index')
-Run $python @('-m','unittest','-v','tests')
+Run $python @('-m','unittest','-v','tests','tests_chat','tests_auth')
 Write-Host 'Instalacion completada. Ejecuta iniciar.bat.'

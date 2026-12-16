@@ -1,12 +1,20 @@
-# HelpDeskIA 2.0 | Ollama local y visión
+# HelpDeskIA 3.1 | Ollama local, chat, escalado y cuentas
 
 Proyecto integrador para Modelos de IA y Sistemas de Aprendizaje Automático. Asistente de incidencias IT en español. Admite texto libre, captura PNG/JPG/WEBP o ambos. Sin API de pago. La IA propone comprobaciones, no ejecuta acciones ni garantiza diagnósticos.
+
+## Novedad 3.1: acceso por perfil
+- **Técnico:** Daniel Andaluz, usuario `daniel.andaluz`. Elige su contraseña (mín. 10 caracteres) en la consola la primera vez que ejecutes `iniciar.bat`. No hay contraseña predeterminada.
+- **Usuario:** selecciona Usuario, crea tu cuenta y accede a tus conversaciones privadas. Solo el técnico puede tomar, responder y cerrar tickets escalados.
+- Para actualizar desde 3.0, sigue `LEEME_PRIMERO.txt` y conserva `runtime/`, `.venv/` y `.git/`. Ejecuta `actualizar.bat` y `iniciar.bat`.
+- Las conversaciones antiguas sin propietario se conservan; solo si todas pertenecen a la misma persona, ejecuta `recuperar_chats.bat` tras registrar su cuenta. Haz copia antes de ejecutar.
+- Consulta [06_Acceso_y_Roles.md](docs/06_Acceso_y_Roles.md). Las notas de versiones anteriores que indican «sin autenticación» se refieren a 3.0 o anteriores.
+- Aplicación local de demostración: no expongas el puerto 8080 a internet. No se ha configurado HTTPS ni infraestructura de producción.
 
 ## Instalación en Windows
 1. Extraer todo el ZIP a una carpeta nueva. Cerrar la ventana del servidor de la versión anterior; si el puerto 6333 está ocupado por otro Qdrant, comprobar `docker ps` antes de detener únicamente el contenedor antiguo del proyecto. No borrar volúmenes.
 2. Instalar Python 3.11–3.14 x64 con PATH, Docker Desktop (WSL2) y Ollama. Si ya están instalados, no repetir. `winget install --id Ollama.Ollama -e` instala Ollama. Abrir Docker Desktop y comprobar `docker info`. Abrir Ollama; si no responde, ejecutar `ollama serve` en otra terminal.
 3. En la carpeta HelpDeskIA, ejecutar `instalar.bat`. Crea `.venv` usando py o python, instala wheels, levanta Qdrant, descarga tres modelos, entrena ML, indexa `helpdeskia_v2` y lanza tests. Requiere internet para primera instalación y varios GB de espacio (modelo visual ~3.2 GB más modelos de texto y embeddings). RAM recomendada 16 GB; en CPU puede tardar.
-4. Ejecutar `iniciar.bat`, dejar ventana abierta y visitar http://localhost:8080. Probar texto, imagen o ambos. No subir datos clínicos, credenciales o información confidencial.
+4. Ejecutar `iniciar.bat`, dejar ventana abierta y visitar http://localhost:8080 tras configurar la cuenta técnica en la consola. Probar texto, imagen o ambos. No subir datos clínicos, credenciales o información confidencial.
 5. Ejecutar `medir.bat` con servicios activos para obtener resultados reales y actualizar `docs/03_Medicion.md`. Completar capturas de navegador y revisar fallos antes de entregar.
 
 ## Comandos manuales (PowerShell, desde la raíz)
@@ -56,3 +64,6 @@ Referencias: https://docs.ollama.com/api/chat · https://docs.ollama.com/api/emb
 - Si falla la visión: ejecuta `reparar_imagenes.bat`. Comprueba Ollama, su versión, descarga el modelo si falta y analiza una captura real de ejemplo, sin depender de Qdrant ni ML. No actualiza Ollama automáticamente.
 - La lectura visual no se pierde si falla ML o la generación posterior. Se aceptan PNG, JPEG, WEBP, BMP, GIF y TIFF (primer fotograma/página); el navegador puede no previsualizar algunos TIFF. Ctrl+V permite pegar capturas.
 - Qwen2.5-VL requiere Ollama 0.7.0 o posterior. El límite de espera de visión es 600 segundos, con contexto 4096 y descarga del modelo de memoria tras responder. La capacidad real depende del equipo. Las pruebas unitarias simulan Ollama; ejecutar la prueba real en Windows.
+
+## Actualización 3.0: chat persistente y escalado humano
+Consulta primero `LEEME_PRIMERO.txt` y `docs/05_Chat_Escalado.md`, que prevalecen sobre los apartados antiguos de la interfaz. Copia los archivos sobre tu instalación y ejecuta `actualizar.bat` sin borrar .venv ni .git. Chat persistente mediante SQLite, segundo MLP de escalado y panel técnico local. Qdrant sigue dedicado al RAG. El ticket queda en la cola local, no se notifica a un técnico externo. Los informes PDF originales describen la versión anterior; el documento 05 detalla los cambios.
