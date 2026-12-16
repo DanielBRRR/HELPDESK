@@ -1,0 +1,26 @@
+test_404_legacy (tests.Unit.test_404_legacy) ... ok
+test_ambiguous (tests.Unit.test_ambiguous) ... ok
+test_bad_image (tests.Unit.test_bad_image) ... ok
+test_chunks (tests.Unit.test_chunks) ... ok
+test_general (tests.Unit.test_general) ... ok
+test_image_data_url_and_bmp (tests.Unit.test_image_data_url_and_bmp) ... ok
+test_image_only (tests.Unit.test_image_only) ... ok
+test_image_payload (tests.Unit.test_image_payload) ... ok
+test_index_missing (tests.Unit.test_index_missing) ... ok
+test_injection (tests.Unit.test_injection) ... ok
+test_integrated_mock (tests.Unit.test_integrated_mock) ... ok
+test_invalid_source (tests.Unit.test_invalid_source) ... ok
+test_ml (tests.Unit.test_ml) ... ok
+test_no_context (tests.Unit.test_no_context) ... ok
+test_rag_failure (tests.Unit.test_rag_failure) ... ok
+test_visual_empty_response (tests.Unit.test_visual_empty_response) ... ok
+test_visual_model_missing (tests.Unit.test_visual_model_missing) ... ok
+test_visual_question_and_memory_options (tests.Unit.test_visual_question_and_memory_options) ... ok
+test_visual_retained_on_llm_failure (tests.Unit.test_visual_retained_on_llm_failure) ... ok
+test_visual_retained_on_ml_failure (tests.Unit.test_visual_retained_on_ml_failure) ... ok
+test_visual_timeout (tests.Unit.test_visual_timeout) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.794s
+
+OK

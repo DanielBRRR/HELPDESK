@@ -1,0 +1,49 @@
+id,texto,categoria,logistica,arbol,red,baseline
+red-6-0,No llego a la carpeta compartida por red,red,red,red,red,correo
+red-6-1,El recurso de red no responde,red,red,red,red,correo
+red-6-2,No accedo al servidor de archivos por red,red,red,red,red,correo
+red-6-3,La unidad de red está desconectada,red,red,red,red,correo
+red-7-0,No puedo navegar aunque estoy conectado,red,red,red,red,correo
+red-7-1,El wifi indica sin Internet,red,red,software,red,correo
+red-7-2,La conexión a Internet no funciona aunque hay wifi,red,red,hardware,red,correo
+red-7-3,La red aparece conectada pero no navega,red,red,red,red,correo
+impresion-6-0,No salen las páginas al enviar a imprimir,impresion,impresion,impresion,impresion,correo
+impresion-6-1,La impresora recibe trabajos pero no imprime,impresion,impresion,impresion,impresion,correo
+impresion-6-2,Pulso imprimir y no sale papel,impresion,impresion,impresion,impresion,correo
+impresion-6-3,El documento no llega a la impresora,impresion,impresion,impresion,impresion,correo
+impresion-7-0,La impresora muestra tóner bajo,impresion,impresion,impresion,impresion,correo
+impresion-7-1,No queda tinta para imprimir,impresion,impresion,impresion,impresion,correo
+impresion-7-2,La impresión sale en blanco por falta de consumible,impresion,impresion,impresion,impresion,correo
+impresion-7-3,El cartucho de la impresora está agotado,impresion,impresion,impresion,impresion,correo
+cuentas-6-0,No entra mi usuario en el dominio,cuentas,cuentas,hardware,cuentas,correo
+cuentas-6-1,Las credenciales de dominio son rechazadas,cuentas,cuentas,cuentas,cuentas,correo
+cuentas-6-2,Mi cuenta corporativa no inicia sesión,cuentas,cuentas,cuentas,cuentas,correo
+cuentas-6-3,El inicio de sesión de dominio falla,cuentas,cuentas,correo,cuentas,correo
+cuentas-7-0,Me piden autenticarme continuamente,cuentas,cuentas,red,cuentas,correo
+cuentas-7-1,Mi sesión se cierra al validar credenciales,cuentas,cuentas,software,cuentas,correo
+cuentas-7-2,El inicio de sesión solicita contraseña varias veces,cuentas,cuentas,software,cuentas,correo
+cuentas-7-3,La cuenta pide volver a iniciar sesión,cuentas,cuentas,cuentas,cuentas,correo
+correo-6-0,El correo no se actualiza,correo,correo,correo,software,correo
+correo-6-1,Los mensajes de Outlook están antiguos,correo,correo,correo,correo,correo
+correo-6-2,La bandeja de entrada no refresca,correo,correo,red,impresion,correo
+correo-6-3,Outlook muestra correos desactualizados,correo,correo,correo,correo,correo
+correo-7-0,El correo vuelve con error de entrega,correo,correo,correo,correo,correo
+correo-7-1,Un email rebota al destinatario,correo,correo,correo,correo,correo
+correo-7-2,Recibo aviso de mensaje no entregado,correo,correo,red,correo,correo
+correo-7-3,Outlook devuelve error al enviar correo,correo,correo,correo,correo,correo
+hardware-6-0,El equipo se apaga de repente,hardware,hardware,software,hardware,correo
+hardware-6-1,El ordenador pierde alimentación,hardware,hardware,software,hardware,correo
+hardware-6-2,El PC se corta sin aviso,hardware,hardware,software,red,correo
+hardware-6-3,El portátil se apaga solo,hardware,hardware,software,hardware,correo
+hardware-7-0,El monitor parpadea,hardware,hardware,software,hardware,correo
+hardware-7-1,La imagen del monitor desaparece intermitentemente,hardware,hardware,software,hardware,correo
+hardware-7-2,La pantalla muestra destellos,hardware,hardware,red,hardware,correo
+hardware-7-3,La pantalla externa pierde señal a ratos,hardware,hardware,hardware,hardware,correo
+software-6-0,El programa tarda mucho al arrancar,software,software,software,hardware,correo
+software-6-1,La aplicación abre muy lentamente,software,software,software,software,correo
+software-6-2,El software se queda cargando,software,software,hardware,software,correo
+software-6-3,La app tarda demasiado en abrir,software,software,software,software,correo
+software-7-0,El sistema muestra error al actualizar una aplicación,software,software,software,software,correo
+software-7-1,El programa no termina de actualizarse,software,software,hardware,software,correo
+software-7-2,La actualización de la app falla,software,software,software,software,correo
+software-7-3,No puedo instalar la nueva versión del software,software,software,software,software,correo

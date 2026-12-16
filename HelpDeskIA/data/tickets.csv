@@ -1,0 +1,193 @@
+id,texto,categoria,grupo,split,origen
+red-0-0,No tengo conexión a Internet,red,red-0,train,sintetico_redaccion_manual
+red-0-1,La red inalámbrica se desconecta,red,red-0,train,sintetico_redaccion_manual
+red-0-2,El wifi no conecta,red,red-0,train,sintetico_redaccion_manual
+red-0-3,El portátil pierde la conexión wifi,red,red-0,train,sintetico_redaccion_manual
+red-1-0,El cable Ethernet no da conexión,red,red-1,train,sintetico_redaccion_manual
+red-1-1,No hay enlace de red por cable,red,red-1,train,sintetico_redaccion_manual
+red-1-2,La conexión LAN no funciona,red,red-1,train,sintetico_redaccion_manual
+red-1-3,El puerto de red no tiene enlace,red,red-1,train,sintetico_redaccion_manual
+red-2-0,No resuelve nombres de servidores,red,red-2,train,sintetico_redaccion_manual
+red-2-1,El DNS no responde,red,red-2,train,sintetico_redaccion_manual
+red-2-2,No abre webs por nombre,red,red-2,train,sintetico_redaccion_manual
+red-2-3,El servidor DNS falla,red,red-2,train,sintetico_redaccion_manual
+red-3-0,La VPN no conecta,red,red-3,train,sintetico_redaccion_manual
+red-3-1,Error al iniciar el túnel VPN,red,red-3,train,sintetico_redaccion_manual
+red-3-2,La conexión remota VPN se corta,red,red-3,train,sintetico_redaccion_manual
+red-3-3,No puedo establecer la VPN,red,red-3,train,sintetico_redaccion_manual
+red-4-0,El equipo no recibe dirección IP,red,red-4,train,sintetico_redaccion_manual
+red-4-1,La IP empieza por 169.254,red,red-4,train,sintetico_redaccion_manual
+red-4-2,El DHCP no asigna dirección,red,red-4,train,sintetico_redaccion_manual
+red-4-3,No se obtiene IP automática,red,red-4,train,sintetico_redaccion_manual
+red-5-0,La red va muy lenta,red,red-5,validation,sintetico_redaccion_manual
+red-5-1,Internet tarda mucho en cargar,red,red-5,validation,sintetico_redaccion_manual
+red-5-2,La conexión tiene mucha latencia,red,red-5,validation,sintetico_redaccion_manual
+red-5-3,La navegación por la red es lenta,red,red-5,validation,sintetico_redaccion_manual
+red-6-0,No llego a la carpeta compartida por red,red,red-6,test,sintetico_redaccion_manual
+red-6-1,El recurso de red no responde,red,red-6,test,sintetico_redaccion_manual
+red-6-2,No accedo al servidor de archivos por red,red,red-6,test,sintetico_redaccion_manual
+red-6-3,La unidad de red está desconectada,red,red-6,test,sintetico_redaccion_manual
+red-7-0,No puedo navegar aunque estoy conectado,red,red-7,test,sintetico_redaccion_manual
+red-7-1,El wifi indica sin Internet,red,red-7,test,sintetico_redaccion_manual
+red-7-2,La conexión a Internet no funciona aunque hay wifi,red,red-7,test,sintetico_redaccion_manual
+red-7-3,La red aparece conectada pero no navega,red,red-7,test,sintetico_redaccion_manual
+impresion-0-0,La impresora está sin conexión,impresion,impresion-0,train,sintetico_redaccion_manual
+impresion-0-1,La impresora aparece offline,impresion,impresion-0,train,sintetico_redaccion_manual
+impresion-0-2,Windows muestra impresora desconectada,impresion,impresion-0,train,sintetico_redaccion_manual
+impresion-0-3,No puedo imprimir porque sale fuera de línea,impresion,impresion-0,train,sintetico_redaccion_manual
+impresion-1-0,Los trabajos se quedan en la cola de impresión,impresion,impresion-1,train,sintetico_redaccion_manual
+impresion-1-1,La cola de impresora está atascada,impresion,impresion-1,train,sintetico_redaccion_manual
+impresion-1-2,No salen los documentos de la cola,impresion,impresion-1,train,sintetico_redaccion_manual
+impresion-1-3,La impresión permanece pendiente,impresion,impresion-1,train,sintetico_redaccion_manual
+impresion-2-0,Sale papel atascado en la impresora,impresion,impresion-2,train,sintetico_redaccion_manual
+impresion-2-1,La impresora indica atasco,impresion,impresion-2,train,sintetico_redaccion_manual
+impresion-2-2,El papel no avanza al imprimir,impresion,impresion-2,train,sintetico_redaccion_manual
+impresion-2-3,Hay una hoja atrapada en la impresora,impresion,impresion-2,train,sintetico_redaccion_manual
+impresion-3-0,La impresión sale con rayas,impresion,impresion-3,train,sintetico_redaccion_manual
+impresion-3-1,La impresora deja manchas en el papel,impresion,impresion-3,train,sintetico_redaccion_manual
+impresion-3-2,Los documentos salen borrosos,impresion,impresion-3,train,sintetico_redaccion_manual
+impresion-3-3,Las páginas impresas tienen mala calidad,impresion,impresion-3,train,sintetico_redaccion_manual
+impresion-4-0,No encuentro el controlador de la impresora,impresion,impresion-4,train,sintetico_redaccion_manual
+impresion-4-1,Falla el driver de impresión,impresion,impresion-4,train,sintetico_redaccion_manual
+impresion-4-2,No se instala la impresora,impresion,impresion-4,train,sintetico_redaccion_manual
+impresion-4-3,Windows pide un controlador para imprimir,impresion,impresion-4,train,sintetico_redaccion_manual
+impresion-5-0,La impresora imprime en tamaño incorrecto,impresion,impresion-5,validation,sintetico_redaccion_manual
+impresion-5-1,Las etiquetas salen desplazadas,impresion,impresion-5,validation,sintetico_redaccion_manual
+impresion-5-2,El formato de papel de impresión es incorrecto,impresion,impresion-5,validation,sintetico_redaccion_manual
+impresion-5-3,Las etiquetas no encajan al imprimir,impresion,impresion-5,validation,sintetico_redaccion_manual
+impresion-6-0,No salen las páginas al enviar a imprimir,impresion,impresion-6,test,sintetico_redaccion_manual
+impresion-6-1,La impresora recibe trabajos pero no imprime,impresion,impresion-6,test,sintetico_redaccion_manual
+impresion-6-2,Pulso imprimir y no sale papel,impresion,impresion-6,test,sintetico_redaccion_manual
+impresion-6-3,El documento no llega a la impresora,impresion,impresion-6,test,sintetico_redaccion_manual
+impresion-7-0,La impresora muestra tóner bajo,impresion,impresion-7,test,sintetico_redaccion_manual
+impresion-7-1,No queda tinta para imprimir,impresion,impresion-7,test,sintetico_redaccion_manual
+impresion-7-2,La impresión sale en blanco por falta de consumible,impresion,impresion-7,test,sintetico_redaccion_manual
+impresion-7-3,El cartucho de la impresora está agotado,impresion,impresion-7,test,sintetico_redaccion_manual
+cuentas-0-0,No recuerdo mi contraseña de Windows,cuentas,cuentas-0,train,sintetico_redaccion_manual
+cuentas-0-1,He olvidado la clave de acceso,cuentas,cuentas-0,train,sintetico_redaccion_manual
+cuentas-0-2,Necesito restablecer mi contraseña,cuentas,cuentas-0,train,sintetico_redaccion_manual
+cuentas-0-3,No puedo entrar con mi contraseña,cuentas,cuentas-0,train,sintetico_redaccion_manual
+cuentas-1-0,Mi usuario está bloqueado,cuentas,cuentas-1,train,sintetico_redaccion_manual
+cuentas-1-1,La cuenta se bloqueó al iniciar sesión,cuentas,cuentas-1,train,sintetico_redaccion_manual
+cuentas-1-2,El sistema dice cuenta bloqueada,cuentas,cuentas-1,train,sintetico_redaccion_manual
+cuentas-1-3,No puedo acceder por bloqueo de usuario,cuentas,cuentas-1,train,sintetico_redaccion_manual
+cuentas-2-0,Mi contraseña ha caducado,cuentas,cuentas-2,train,sintetico_redaccion_manual
+cuentas-2-1,El sistema pide cambiar clave vencida,cuentas,cuentas-2,train,sintetico_redaccion_manual
+cuentas-2-2,La clave de acceso expiró,cuentas,cuentas-2,train,sintetico_redaccion_manual
+cuentas-2-3,No puedo entrar porque la contraseña está caducada,cuentas,cuentas-2,train,sintetico_redaccion_manual
+cuentas-3-0,No tengo permisos para una carpeta,cuentas,cuentas-3,train,sintetico_redaccion_manual
+cuentas-3-1,Acceso denegado a un recurso con mi usuario,cuentas,cuentas-3,train,sintetico_redaccion_manual
+cuentas-3-2,Mi cuenta carece de permisos,cuentas,cuentas-3,train,sintetico_redaccion_manual
+cuentas-3-3,Necesito autorización para acceder a archivos,cuentas,cuentas-3,train,sintetico_redaccion_manual
+cuentas-4-0,El código MFA no llega,cuentas,cuentas-4,train,sintetico_redaccion_manual
+cuentas-4-1,No recibo el código de doble factor,cuentas,cuentas-4,train,sintetico_redaccion_manual
+cuentas-4-2,Falla la autenticación multifactor,cuentas,cuentas-4,train,sintetico_redaccion_manual
+cuentas-4-3,El segundo factor no funciona,cuentas,cuentas-4,train,sintetico_redaccion_manual
+cuentas-5-0,Necesito una cuenta nueva,cuentas,cuentas-5,validation,sintetico_redaccion_manual
+cuentas-5-1,Solicito alta de usuario,cuentas,cuentas-5,validation,sintetico_redaccion_manual
+cuentas-5-2,Hay que crear una cuenta corporativa,cuentas,cuentas-5,validation,sintetico_redaccion_manual
+cuentas-5-3,Necesito credenciales de un nuevo empleado,cuentas,cuentas-5,validation,sintetico_redaccion_manual
+cuentas-6-0,No entra mi usuario en el dominio,cuentas,cuentas-6,test,sintetico_redaccion_manual
+cuentas-6-1,Las credenciales de dominio son rechazadas,cuentas,cuentas-6,test,sintetico_redaccion_manual
+cuentas-6-2,Mi cuenta corporativa no inicia sesión,cuentas,cuentas-6,test,sintetico_redaccion_manual
+cuentas-6-3,El inicio de sesión de dominio falla,cuentas,cuentas-6,test,sintetico_redaccion_manual
+cuentas-7-0,Me piden autenticarme continuamente,cuentas,cuentas-7,test,sintetico_redaccion_manual
+cuentas-7-1,Mi sesión se cierra al validar credenciales,cuentas,cuentas-7,test,sintetico_redaccion_manual
+cuentas-7-2,El inicio de sesión solicita contraseña varias veces,cuentas,cuentas-7,test,sintetico_redaccion_manual
+cuentas-7-3,La cuenta pide volver a iniciar sesión,cuentas,cuentas-7,test,sintetico_redaccion_manual
+correo-0-0,Outlook no recibe correos,correo,correo-0,train,sintetico_redaccion_manual
+correo-0-1,No llegan mensajes a mi buzón,correo,correo-0,train,sintetico_redaccion_manual
+correo-0-2,El correo entrante no se sincroniza,correo,correo-0,train,sintetico_redaccion_manual
+correo-0-3,No aparecen emails nuevos en Outlook,correo,correo-0,train,sintetico_redaccion_manual
+correo-1-0,No puedo enviar correos,correo,correo-1,train,sintetico_redaccion_manual
+correo-1-1,Los mensajes se quedan en bandeja de salida,correo,correo-1,train,sintetico_redaccion_manual
+correo-1-2,El envío de email falla,correo,correo-1,train,sintetico_redaccion_manual
+correo-1-3,Outlook no manda mensajes,correo,correo-1,train,sintetico_redaccion_manual
+correo-2-0,El buzón de correo está lleno,correo,correo-2,train,sintetico_redaccion_manual
+correo-2-1,No queda espacio en mi buzón,correo,correo-2,train,sintetico_redaccion_manual
+correo-2-2,Outlook avisa de cuota superada,correo,correo-2,train,sintetico_redaccion_manual
+correo-2-3,Mi correo tiene almacenamiento agotado,correo,correo-2,train,sintetico_redaccion_manual
+correo-3-0,No aparece el calendario de Outlook,correo,correo-3,train,sintetico_redaccion_manual
+correo-3-1,No veo las citas de correo,correo,correo-3,train,sintetico_redaccion_manual
+correo-3-2,Mi calendario de Outlook no sincroniza,correo,correo-3,train,sintetico_redaccion_manual
+correo-3-3,Faltan reuniones en el calendario,correo,correo-3,train,sintetico_redaccion_manual
+correo-4-0,No puedo abrir un adjunto de correo,correo,correo-4,train,sintetico_redaccion_manual
+correo-4-1,Outlook bloquea el archivo adjunto,correo,correo-4,train,sintetico_redaccion_manual
+correo-4-2,El email no descarga adjuntos,correo,correo-4,train,sintetico_redaccion_manual
+correo-4-3,No abre el documento adjunto del mensaje,correo,correo-4,train,sintetico_redaccion_manual
+correo-5-0,Mi firma de correo no aparece,correo,correo-5,validation,sintetico_redaccion_manual
+correo-5-1,Outlook no incluye mi firma,correo,correo-5,validation,sintetico_redaccion_manual
+correo-5-2,La firma de los emails desapareció,correo,correo-5,validation,sintetico_redaccion_manual
+correo-5-3,No sale la firma al redactar correo,correo,correo-5,validation,sintetico_redaccion_manual
+correo-6-0,El correo no se actualiza,correo,correo-6,test,sintetico_redaccion_manual
+correo-6-1,Los mensajes de Outlook están antiguos,correo,correo-6,test,sintetico_redaccion_manual
+correo-6-2,La bandeja de entrada no refresca,correo,correo-6,test,sintetico_redaccion_manual
+correo-6-3,Outlook muestra correos desactualizados,correo,correo-6,test,sintetico_redaccion_manual
+correo-7-0,El correo vuelve con error de entrega,correo,correo-7,test,sintetico_redaccion_manual
+correo-7-1,Un email rebota al destinatario,correo,correo-7,test,sintetico_redaccion_manual
+correo-7-2,Recibo aviso de mensaje no entregado,correo,correo-7,test,sintetico_redaccion_manual
+correo-7-3,Outlook devuelve error al enviar correo,correo,correo-7,test,sintetico_redaccion_manual
+hardware-0-0,El ordenador no enciende,hardware,hardware-0,train,sintetico_redaccion_manual
+hardware-0-1,El PC no responde al botón de encendido,hardware,hardware-0,train,sintetico_redaccion_manual
+hardware-0-2,No hay luz de alimentación del equipo,hardware,hardware-0,train,sintetico_redaccion_manual
+hardware-0-3,El portátil no arranca al pulsar encendido,hardware,hardware-0,train,sintetico_redaccion_manual
+hardware-1-0,La pantalla no da imagen,hardware,hardware-1,train,sintetico_redaccion_manual
+hardware-1-1,El monitor se queda negro,hardware,hardware-1,train,sintetico_redaccion_manual
+hardware-1-2,No hay señal en el monitor,hardware,hardware-1,train,sintetico_redaccion_manual
+hardware-1-3,La pantalla externa no muestra nada,hardware,hardware-1,train,sintetico_redaccion_manual
+hardware-2-0,El teclado no funciona,hardware,hardware-2,train,sintetico_redaccion_manual
+hardware-2-1,No responden las teclas,hardware,hardware-2,train,sintetico_redaccion_manual
+hardware-2-2,El teclado USB no escribe,hardware,hardware-2,train,sintetico_redaccion_manual
+hardware-2-3,No puedo escribir con el teclado,hardware,hardware-2,train,sintetico_redaccion_manual
+hardware-3-0,El ratón no mueve el cursor,hardware,hardware-3,train,sintetico_redaccion_manual
+hardware-3-1,El mouse no responde,hardware,hardware-3,train,sintetico_redaccion_manual
+hardware-3-2,El puntero se queda quieto,hardware,hardware-3,train,sintetico_redaccion_manual
+hardware-3-3,El ratón USB no funciona,hardware,hardware-3,train,sintetico_redaccion_manual
+hardware-4-0,La batería del portátil no carga,hardware,hardware-4,train,sintetico_redaccion_manual
+hardware-4-1,El cargador no carga la batería,hardware,hardware-4,train,sintetico_redaccion_manual
+hardware-4-2,El portátil no recibe alimentación de carga,hardware,hardware-4,train,sintetico_redaccion_manual
+hardware-4-3,La batería se agota aunque está enchufado,hardware,hardware-4,train,sintetico_redaccion_manual
+hardware-5-0,El ordenador se calienta mucho,hardware,hardware-5,validation,sintetico_redaccion_manual
+hardware-5-1,El ventilador hace mucho ruido,hardware,hardware-5,validation,sintetico_redaccion_manual
+hardware-5-2,El equipo tiene temperatura elevada,hardware,hardware-5,validation,sintetico_redaccion_manual
+hardware-5-3,El portátil se sobrecalienta,hardware,hardware-5,validation,sintetico_redaccion_manual
+hardware-6-0,El equipo se apaga de repente,hardware,hardware-6,test,sintetico_redaccion_manual
+hardware-6-1,El ordenador pierde alimentación,hardware,hardware-6,test,sintetico_redaccion_manual
+hardware-6-2,El PC se corta sin aviso,hardware,hardware-6,test,sintetico_redaccion_manual
+hardware-6-3,El portátil se apaga solo,hardware,hardware-6,test,sintetico_redaccion_manual
+hardware-7-0,El monitor parpadea,hardware,hardware-7,test,sintetico_redaccion_manual
+hardware-7-1,La imagen del monitor desaparece intermitentemente,hardware,hardware-7,test,sintetico_redaccion_manual
+hardware-7-2,La pantalla muestra destellos,hardware,hardware-7,test,sintetico_redaccion_manual
+hardware-7-3,La pantalla externa pierde señal a ratos,hardware,hardware-7,test,sintetico_redaccion_manual
+software-0-0,Una aplicación se cierra sola,software,software-0,train,sintetico_redaccion_manual
+software-0-1,El programa se bloquea al abrir,software,software-0,train,sintetico_redaccion_manual
+software-0-2,Una app se congela,software,software-0,train,sintetico_redaccion_manual
+software-0-3,El software deja de responder,software,software-0,train,sintetico_redaccion_manual
+software-1-0,No puedo instalar una aplicación,software,software-1,train,sintetico_redaccion_manual
+software-1-1,El instalador de un programa falla,software,software-1,train,sintetico_redaccion_manual
+software-1-2,La instalación de software da error,software,software-1,train,sintetico_redaccion_manual
+software-1-3,No se completa la instalación de la app,software,software-1,train,sintetico_redaccion_manual
+software-2-0,Windows no instala actualizaciones,software,software-2,train,sintetico_redaccion_manual
+software-2-1,Falla Windows Update,software,software-2,train,sintetico_redaccion_manual
+software-2-2,La actualización del sistema se queda parada,software,software-2,train,sintetico_redaccion_manual
+software-2-3,No se aplican los parches de Windows,software,software-2,train,sintetico_redaccion_manual
+software-3-0,El navegador se bloquea,software,software-3,train,sintetico_redaccion_manual
+software-3-1,Edge se cierra al abrir pestañas,software,software-3,train,sintetico_redaccion_manual
+software-3-2,Chrome deja de responder,software,software-3,train,sintetico_redaccion_manual
+software-3-3,El navegador no abre correctamente,software,software-3,train,sintetico_redaccion_manual
+software-4-0,No puedo abrir archivos PDF,software,software-4,train,sintetico_redaccion_manual
+software-4-1,El lector PDF falla,software,software-4,train,sintetico_redaccion_manual
+software-4-2,La aplicación de PDF no abre documentos,software,software-4,train,sintetico_redaccion_manual
+software-4-3,El visor de PDF se cierra,software,software-4,train,sintetico_redaccion_manual
+software-5-0,Un programa muestra error de licencia,software,software-5,validation,sintetico_redaccion_manual
+software-5-1,La aplicación pide activar licencia,software,software-5,validation,sintetico_redaccion_manual
+software-5-2,El software indica licencia vencida,software,software-5,validation,sintetico_redaccion_manual
+software-5-3,No puedo usar la app por activación,software,software-5,validation,sintetico_redaccion_manual
+software-6-0,El programa tarda mucho al arrancar,software,software-6,test,sintetico_redaccion_manual
+software-6-1,La aplicación abre muy lentamente,software,software-6,test,sintetico_redaccion_manual
+software-6-2,El software se queda cargando,software,software-6,test,sintetico_redaccion_manual
+software-6-3,La app tarda demasiado en abrir,software,software-6,test,sintetico_redaccion_manual
+software-7-0,El sistema muestra error al actualizar una aplicación,software,software-7,test,sintetico_redaccion_manual
+software-7-1,El programa no termina de actualizarse,software,software-7,test,sintetico_redaccion_manual
+software-7-2,La actualización de la app falla,software,software-7,test,sintetico_redaccion_manual
+software-7-3,No puedo instalar la nueva versión del software,software,software-7,test,sintetico_redaccion_manual

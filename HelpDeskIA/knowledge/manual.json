@@ -1,0 +1,86 @@
+[
+  {
+    "id": "RED01",
+    "category": "red",
+    "title": "Wi-Fi sin Internet",
+    "keywords": "wifi, conexión, internet, navegar, red inalámbrica",
+    "text": "Comprueba si otros equipos tienen conexión y si el modo avión está desactivado. Verifica que estás en la red autorizada. Si solo falla un equipo, revisa el estado de conexión y la configuración IP. Registra el alcance y escala a redes si afecta a varios equipos."
+  },
+  {
+    "id": "RED02",
+    "category": "red",
+    "title": "VPN y DNS",
+    "keywords": "vpn, túnel, remoto, dns, nombres, ethernet, dhcp, ip, carpeta compartida",
+    "text": "Verifica primero la conectividad normal. Para VPN comprueba el mensaje de error y el estado del servicio autorizado. Para DNS registra el servidor configurado y si falla la resolución de nombres. Para DHCP revisa si la dirección es 169.254 y escala a redes. No cambies parámetros corporativos sin autorización."
+  },
+  {
+    "id": "IMP01",
+    "category": "impresion",
+    "title": "Cola y conexión de impresión",
+    "keywords": "impresora, imprimir, impresión, cola, offline, fuera de línea",
+    "text": "Verifica que la impresora está encendida y disponible. Comprueba la impresora seleccionada y el estado de la cola de impresión. Registra el mensaje de error. No borres trabajos de otros usuarios; escala si la cola permanece bloqueada."
+  },
+  {
+    "id": "IMP02",
+    "category": "impresion",
+    "title": "Papel y consumibles",
+    "keywords": "papel, atasco, tóner, tinta, cartucho, etiquetas, controlador, driver, manchas",
+    "text": "Consulta el panel de estado y el manual del fabricante. Si hay atasco, sigue las indicaciones del equipo sin forzar piezas. Comprueba el nivel de tóner o tinta y el tamaño de papel configurado. Solicita un consumible autorizado o escala a soporte."
+  },
+  {
+    "id": "CTA01",
+    "category": "cuentas",
+    "title": "Acceso y bloqueo de cuenta",
+    "keywords": "contraseña, cuenta, usuario, credenciales, bloqueo, dominio, sesión",
+    "text": "Verifica la identidad por el canal oficial de soporte. Comprueba si hay aviso de cuenta bloqueada o contraseña caducada. Solicita el restablecimiento por el portal autorizado. Nunca pidas la contraseña ni el código de autenticación del usuario."
+  },
+  {
+    "id": "CTA02",
+    "category": "cuentas",
+    "title": "Permisos y doble factor",
+    "keywords": "permisos, acceso denegado, mfa, autenticación, factor, alta, cuenta",
+    "text": "Registra el recurso y el mensaje de error. Los permisos requieren aprobación del responsable del recurso. Para MFA usa el procedimiento oficial de recuperación de identidad. No desactives la protección ni compartas códigos."
+  },
+  {
+    "id": "COR01",
+    "category": "correo",
+    "title": "Correo no sincronizado o envío fallido",
+    "keywords": "outlook, correo, buzón, email, mensajes, bandeja, sincroniza, envío",
+    "text": "Comprueba si el correo web autorizado funciona y si existe conexión. Verifica si Outlook muestra modo sin conexión. Revisa bandeja de salida y cuota del buzón. Registra el error sin incluir contenido de mensajes y escala si persiste."
+  },
+  {
+    "id": "COR02",
+    "category": "correo",
+    "title": "Adjuntos y calendario",
+    "keywords": "adjunto, calendario, reuniones, firma, cita, rebota, correo",
+    "text": "Comprueba el calendario o mensaje en el correo web autorizado. No abras adjuntos sospechosos ni eludas los controles. Revisa la configuración de firma si procede. Ante un rebote registra el código de error y escala al equipo de correo."
+  },
+  {
+    "id": "HW01",
+    "category": "hardware",
+    "title": "Alimentación y apagados",
+    "keywords": "encendido, enciende, alimentación, cargador, batería, apaga, calor, ventilador",
+    "text": "Comprueba el cable de alimentación y la toma de corriente de forma segura. Si hay olor a quemado, calor anormal o daños visibles, deja de usar el equipo y escala. No abras el equipo ni manipules componentes eléctricos. Registra luces de estado."
+  },
+  {
+    "id": "HW02",
+    "category": "hardware",
+    "title": "Pantalla y periféricos",
+    "keywords": "monitor, pantalla, señal, teclado, ratón, mouse, cursor, imagen",
+    "text": "Comprueba la conexión del cable y la entrada seleccionada del monitor. Verifica alimentación y prueba un cable compatible autorizado si está disponible. Para teclado o ratón revisa la conexión USB. Registra el resultado y escala si no se recupera."
+  },
+  {
+    "id": "SW01",
+    "category": "software",
+    "title": "Aplicación bloqueada",
+    "keywords": "aplicación, app, programa, software, bloquea, navegador, pdf, cierra",
+    "text": "Registra el mensaje de error y la versión de la aplicación. Guarda el trabajo antes de cerrar o reiniciar la aplicación. Comprueba si el fallo se reproduce y si existe una actualización autorizada. Escala con los pasos de reproducción."
+  },
+  {
+    "id": "SW02",
+    "category": "software",
+    "title": "Instalación y actualizaciones",
+    "keywords": "instalar, instalación, actualización, actualizar, licencia, windows update, parches",
+    "text": "Comprueba los requisitos y el mensaje de error. Usa únicamente el catálogo autorizado de software. Las licencias y los permisos de instalación deben gestionarse por soporte. No desactives protecciones ni instales paquetes de origen desconocido."
+  }
+]

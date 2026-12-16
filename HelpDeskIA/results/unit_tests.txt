@@ -1,0 +1,19 @@
+test_404_legacy (tests.Unit.test_404_legacy) ... ok
+test_ambiguous (tests.Unit.test_ambiguous) ... ok
+test_bad_image (tests.Unit.test_bad_image) ... ok
+test_chunks (tests.Unit.test_chunks) ... ok
+test_general (tests.Unit.test_general) ... ok
+test_image_only (tests.Unit.test_image_only) ... ok
+test_image_payload (tests.Unit.test_image_payload) ... ok
+test_index_missing (tests.Unit.test_index_missing) ... ok
+test_injection (tests.Unit.test_injection) ... ok
+test_integrated_mock (tests.Unit.test_integrated_mock) ... ok
+test_invalid_source (tests.Unit.test_invalid_source) ... ok
+test_ml (tests.Unit.test_ml) ... ok
+test_no_context (tests.Unit.test_no_context) ... ok
+test_rag_failure (tests.Unit.test_rag_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.797s
+
+OK
