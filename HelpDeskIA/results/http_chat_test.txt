@@ -1,0 +1,3 @@
+Prueba local HTTP superada: creación de chat, historial, seguimiento contextual, escalado por fallo, cola, asignación, respuesta humana, cierre y prioridad por enfado.
+Agente de IA simulado. No se ejecutó Ollama ni Qdrant reales.
+JavaScript: node --check superado. No se pudo ejecutar la prueba visual en navegador Chromium en este entorno (binario ausente).

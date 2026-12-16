@@ -1,0 +1,56 @@
+HELPDESKIA 3.1 - LOGIN DE USUARIOS Y TECNICO
+
+ACTUALIZAR SIN PERDER LOS DATOS:
+1. Cierra iniciar.bat y guarda una copia de seguridad de tu carpeta actual.
+2. Extrae el ZIP. Copia el contenido de HelpDeskIA a tu carpeta actual
+   del proyecto (donde estan agent.py e iniciar.bat). Acepta reemplazar.
+   Conserva .venv, .git y runtime si existen. No copies una carpeta dentro de otra.
+3. Ejecuta actualizar.bat: entrena el modelo de escalado y ejecuta las pruebas.
+4. Ejecuta iniciar.bat. La PRIMERA VEZ la consola pide configurar la cuenta:
+   Tecnico: Daniel Andaluz
+   Usuario: daniel.andaluz
+   Contrasena: elige una de 10 a 128 caracteres y repitela.
+   Al escribir no aparecen caracteres en pantalla; es normal.
+5. Con el servidor iniciado, abre http://localhost:8080 y pulsa Ctrl+F5.
+
+INSTALACION NUEVA:
+Extrae el ZIP, abre HelpDeskIA, ejecuta instalar.bat y luego iniciar.bat.
+Requiere Python, Ollama y Docker Desktop. No se incluyen .venv ni los modelos
+de Ollama (se descargan durante la instalacion). El modelo MLP se incluye entrenado.
+
+USUARIO Y TECNICO:
+- En la pantalla inicial elige Usuario y Crear cuenta. Registra tu nombre,
+  usuario y contrasena. Podras volver a iniciar sesion con esas credenciales.
+- Para entrar como Daniel Andaluz, selecciona Tecnico e introduce
+  daniel.andaluz y la contrasena que elegiste en la consola.
+- Para probar los dos perfiles simultaneamente, abre una ventana normal y una
+  InPrivate/incognito. Las pestanas del mismo perfil comparten sesion.
+
+PRUEBA COMPLETA:
+- Como usuario escribe "Mi impresora no imprime", luego "Es una Brother".
+  Cierra sesion y entra otra vez: se conserva tu historial.
+- En otro chat escribe "Quiero hablar con un humano", o pulsa Hablar con un
+  tecnico. Tambien se escala por enfado, fallo reiterado o incapacidad de la IA.
+- Como Daniel Andaluz, abre el ticket en tu panel, pulsa Tomar ticket, responde
+  y cierra la incidencia cuando corresponda.
+- Como usuario, revisa el mismo chat para ver la respuesta humana.
+
+DATOS ANTERIORES Y CONTRASENA:
+- Los chats de 3.0 sin propietario se conservan en SQLite, pero no se muestran
+  a usuarios nuevos. Los tickets escalados si son visibles para Daniel.
+- Si todos los chats antiguos pertenecen a una misma persona, registra primero
+  su cuenta, cierra el servidor, haz copia de runtime y ejecuta
+  recuperar_chats.bat. Introduce su usuario y confirma con SI. Si hay chats
+  de varias personas, no uses esa herramienta para asignarlos todos.
+- Si olvidas la contrasena del tecnico, ejecuta restablecer_tecnico.bat
+  desde el equipo local. Las sesiones tecnicas anteriores se invalidan.
+
+ALMACENAMIENTO:
+runtime/helpdesk.sqlite3: cuentas, sesiones, conversaciones, mensajes y tickets.
+Las contrasenas se almacenan derivadas con PBKDF2 y sal aleatoria, no en claro.
+Qdrant conserva exclusivamente la documentacion vectorial del RAG.
+Las capturas originales no se almacenan; su lectura textual puede conservarse.
+
+Aplicacion local de demostracion. No publicar el puerto 8080 en internet.
+No subir runtime, capturas sensibles ni credenciales a GitHub.
+Ver docs/06_Acceso_y_Roles.md; sustituye las indicaciones antiguas sobre acceso.
